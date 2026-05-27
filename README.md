@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Atish 👋
 
-<!--
-**atishgit16/atishgit16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 MCA Student & MERN Stack Developer  
+🚀 Interested in AI, IoT & Full Stack Development  
+📍 Mumbai, India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+- MERN Stack
+- React.js
+- Node.js
+- MongoDB
+- Tailwind CSS
+- Python
+- Firebase
+- Git & GitHub
+
+---
+
+## 📌 Featured Projects
+### WaitFree Clinic AI
+AI-based appointment & waiting time management system.
+
+### Brew Heaven Cafe
+Cafe management web app with payments & admin dashboard.
+
+### Invest Broker
+Stock market screener and investment platform.
+
+---
+
+## 🌐 Connect With Me
+- LinkedIn: [linkedin.com/in/atishghanekar](https://www.linkedin.com/in/atish-ghanekar-739283251) 
+- GitHub: github.com/atishgit16
